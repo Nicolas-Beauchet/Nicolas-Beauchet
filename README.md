@@ -16,14 +16,15 @@
 
 ## 📑 Sommaire
 
-* <a href="#-quête-principale-mon-profil">👤</a> Quête Principale
-* <a href="#-arsenal--environnement-technique">⚔️</a> Arsenal & Environnement Technique
-* <a href="#-carte-de-linfrastructure-interactive">🗺️</a> Carte de l'Infrastructure Interactive
-* <a href="#-projets-phares">🏰</a> Projets Phares
-* <a href="#-me-contacter">🌐</a> Me Contacter
+- <a href="#quete-principale">👤</a> Quête Principale
+- <a href="#arsenal">⚔️</a> Arsenal & Environnement Technique
+- <a href="#carte-infra">🗺️</a> Carte de l'Infrastructure Interactive
+- <a href="#projets-phares">🏰</a> Projets Phares
+- <a href="#contact">🌐</a> Me Contacter
 
 <br>
 
+<a id="quete-principale"></a>
 ## 👤 Quête Principale
 
 Après un premier chapitre de ma vie professionnelle où j'ai pu développer ma rigueur, ma gestion de projet et mon sens du service, j'ai choisi d'opérer un `reboot` de ma carrière pour me consacrer pleinement à ma passion : l'informatique et les infrastructures.
@@ -34,6 +35,7 @@ Ce dépôt reflète mon environnement de travail quotidien (`Labs`, `scripts Bas
 
 <br>
 
+<a id="arsenal"></a>
 ## ⚔️ Arsenal & Environnement Technique
 
 Mon expertise se concentre autour de trois piliers fondamentaux : la robustesse des environnements `Linux`, l'administration globale `Microsoft` et la sécurisation des architectures réseau.
@@ -55,6 +57,7 @@ Mon expertise se concentre autour de trois piliers fondamentaux : la robustesse 
 
 <br>
 
+<a id="carte-infra"></a>
 ## 🗺️ Carte de l'Infrastructure (Interactive)
 
 <div align="center">
